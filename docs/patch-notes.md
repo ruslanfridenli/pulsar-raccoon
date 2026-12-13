@@ -394,3 +394,4 @@
 - patch 79 — pulsar raccoon — pixel forge
 - patch 80 — pulsar raccoon — pixel forge
 - patch 81 — pulsar raccoon — pixel forge
+- patch 82 — pulsar raccoon — pixel forge
